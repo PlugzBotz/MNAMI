@@ -67,6 +67,35 @@ document.addEventListener('DOMContentLoaded', function () {
     ];
 
     const appData = [
+         {
+            id: 'Taz180',
+            name: '🔌 Taz 180 🔌',
+            type: 'Taz180',
+            quality: '🤍 Taz 180',
+            image: 'Categ.png',
+            products: [
+                   {
+                            id: 'Orange Kush 🍊',
+                            flag: '🧨',
+                            name: 'Orange Kush 🍊' ,
+                            farm: 'Ami\'Selection 🤗',
+                            promoEligible: true,
+                            featured: true,
+                            type: 'Hash',
+                            image:'ProductOKS.jpg',
+                            video:'VideoOKS.mp4',
+                            description: '',
+                            tarifs: [
+                                { weight: '1', price: 10.00 },               
+                                { weight: '5', price: 40.00 },               
+                                { weight: '10', price: 70.00 },               
+                                { weight: '25', price: 120.00 },               
+                                { weight: '50', price: 200.00 },               
+                                { weight: '100', price: 350.00 },               
+                            ]
+                    },
+            ] // Les produits s'insèrent directement ici
+        },
           {
             id: 'BLANCHE',
             name: '🔌 BLANCHE ☣️',
